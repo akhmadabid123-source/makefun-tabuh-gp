@@ -1,0 +1,5 @@
+body { margin: 0; background: #17101f; color: #f2e7d0; font-family: system-ui, sans-serif; }
+main { max-width: 1280px; margin: 0 auto; padding: 10px; }
+canvas { width: 100%; height: auto; display: block; border-radius: 14px; box-shadow: 0 12px 44px rgba(0,0,0,.55); }
+.help { text-align: center; font-size: 15px; line-height: 1.55; color: #cfc4ae; }
+.help b { color: #ffd700; }
